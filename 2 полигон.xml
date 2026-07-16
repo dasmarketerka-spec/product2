@@ -2013,21 +2013,6 @@
 <country_of_origin>Россия</country_of_origin>
 <custom_label_0>том ям</custom_label_0>
 </offer>
-<offer id="9520" available="true">
-<url>https://xn--e1afka0abm4b.xn--p1ai/bugulma/sellbox/product/9520-brelok-sellvestr-na-vybor</url>
-<price>0</price>
-<currencyId>RUR</currencyId>
-<categoryId>297</categoryId>
-<picture>https://xn--e1afka0abm4b.xn--p1ai/__/images/menuProduct/6a16c4052dd82_w900.jpg</picture>
-<pickup>true</pickup>
-<delivery>true</delivery>
-<name>Брелок Селлвестр (на выбор)</name>
-<description/>
-<weight>1 шт</weight>
-<vendor>Сушиселл</vendor>
-<country_of_origin>Россия</country_of_origin>
-<custom_label_0>дети любят</custom_label_0>
-</offer>
 <offer id="9532" available="true">
 <url>https://xn--e1afka0abm4b.xn--p1ai/bugulma/tom-yam/product/9532-tom-yam-s-kuricei</url>
 <price>599</price>
